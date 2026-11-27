@@ -27,19 +27,19 @@
   venue_en: Nakdong Art Center, Busan
   title_ko: 낙동아트센터 개관 1주년 기념 페스티벌
   venue_ko: 낙동아트센터 앙상블극장, 부산
-  hidden: true
+  hidden: false
 - date: 2027-01-20
   title_en: Nakdong Art Center 1st Anniversary Festival
   venue_en: Nakdong Art Center, Busan
   title_ko: 낙동아트센터 개관 1주년 기념 페스티벌
   venue_ko: 낙동아트센터 앙상블극장, 부산
-  hidden: true
+  hidden: false
 - date: 2027-01-28
   title_en: Nakdong Art Center 1st Anniversary Festival
   venue_en: Nakdong Art Center, Busan
   title_ko: 낙동아트센터 개관 1주년 기념 페스티벌
   venue_ko: 낙동아트센터 콘서트홀, 부산
-  hidden: true
+  hidden: false
 - date: 2027-02-06
   title_en: Confringo Piano Quartet Concert
   venue_en: Weinbrennersaal, Baden-Baden
